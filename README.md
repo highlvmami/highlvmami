@@ -54,10 +54,6 @@ Third-year Software Engineering student at Manisa Celal Bayar University. I desi
 
 **Manisa Celal Bayar University**, B.Sc. in Software Engineering (2024 – present)
 
-## Achievements
-
-- **1st place**, industrial engineering competition organized by Arkhon (2026), followed by company training in MRP and supply chain planning
-
 ## Currently learning
 
 Machine learning, cybersecurity and computer networks
