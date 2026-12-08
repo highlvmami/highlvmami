@@ -12,48 +12,26 @@
 
 ## About me
 
-I'm a 3rd-year Software Engineering student in Istanbul. I build complete products end to end, from the database and API to the interface and deployment, and publish them as open source under the **Lumora** name. I'm currently looking for **internship and junior developer** opportunities.
+Third-year Software Engineering student at Manisa Celal Bayar University. I design and build products end to end, covering database, API, interface and deployment, and publish my work under the **Lumora** name.
 
-## What I work on
+**Open to software engineering internships and junior developer roles.**
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Full-stack web</b><br>
-      <sub>Node.js, Next.js and SvelteKit apps with PostgreSQL and SQLite, from auth to deployment.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <b>Real-time systems</b><br>
-      <sub>Go and WebSocket servers for live collaboration, shared rooms and multiplayer sync.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Desktop tools</b><br>
-      <sub>Windows apps in Python and C# / .NET, shipped as installers with auto-updates.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <b>Game development</b><br>
-      <sub>Godot projects with gameplay systems and an online co-op server.</sub>
-    </td>
-  </tr>
-</table>
+## Areas of focus
+
+| Area | Experience |
+| --- | --- |
+| Full-stack web | ASP.NET Core, Node.js, Next.js and SvelteKit with PostgreSQL and SQLite |
+| Real-time systems | WebSocket and SignalR for live collaboration and multiplayer |
+| Desktop software | C# / .NET, Python, C++ and Electron applications for Windows |
+| Game development | Godot projects with an online co-op server |
 
 ## Tech stack
 
 | Area | Technologies |
 | --- | --- |
-| Languages | <img src="https://skillicons.dev/icons?i=js,ts,python,go,cs,dart" height="36" alt="JavaScript, TypeScript, Python, Go, C#, Dart" /> |
+| Languages | <img src="https://skillicons.dev/icons?i=cs,ts,js,python,go,cpp" height="36" alt="C#, TypeScript, JavaScript, Python, Go, C++" /> |
 | Frontend | <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,svelte,tailwind" height="36" alt="HTML, CSS, React, Next.js, Svelte, Tailwind" /> |
 | Backend | <img src="https://skillicons.dev/icons?i=nodejs,express,go,dotnet" height="36" alt="Node.js, Express, Go, .NET" /> |
 | Data | <img src="https://skillicons.dev/icons?i=postgres,sqlite,prisma,firebase" height="36" alt="PostgreSQL, SQLite, Prisma, Firebase" /> |
-| Mobile and games | <img src="https://skillicons.dev/icons?i=flutter,kotlin,godot" height="36" alt="Flutter, Kotlin, Godot" /> |
+| Desktop and games | <img src="https://skillicons.dev/icons?i=electron,qt,godot" height="36" alt="Electron, Qt, Godot" /> |
 | Tools | <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vscode" height="36" alt="Git, GitHub, GitHub Actions, Docker, VS Code" /> |
-
-## Projects
-
-All my projects, with screenshots, live demos and downloads, are on the **[Lumora projects page](https://lumora.is-a.dev/en/projects/)**.
-
----
-
-<p align="center"><sub>“What makes me better is not learning things, but building things.”</sub></p>
