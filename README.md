@@ -24,6 +24,18 @@ Third-year Software Engineering student at Manisa Celal Bayar University. I desi
 | Real-time systems | WebSocket and SignalR for live collaboration and multiplayer |
 | Desktop software | C# / .NET, Python, C++ and Electron applications for Windows |
 | Game development | Godot projects with an online co-op server |
+| Networking | TCP/IP fundamentals, packet capture and PCAP analysis |
+| Cybersecurity | Hands-on labs and CTF practice in the Siber Vatan program: Linux, Nmap, service enumeration |
+
+## What I've learned by building
+
+- **Architecture:** layered backend design (Domain, Application, Infrastructure, API) with Entity Framework Core migrations
+- **Security:** authentication with JWT and OAuth, password hashing, rate limiting, server-side validation
+- **Real-time:** WebSocket and SignalR communication, room-based concurrency in Go
+- **Networking:** live packet capture and PCAP/PCAPNG parsing
+- **Machine learning:** reinforcement learning (Q-learning) for test input selection
+- **Delivery:** Docker deployments, CI pipelines, Windows installers and verified auto-updates
+- **Product quality:** automated tests, static analysis, offline support and multilingual interfaces
 
 ## Tech stack
 
@@ -34,4 +46,18 @@ Third-year Software Engineering student at Manisa Celal Bayar University. I desi
 | Backend | <img src="https://skillicons.dev/icons?i=nodejs,express,go,dotnet" height="36" alt="Node.js, Express, Go, .NET" /> |
 | Data | <img src="https://skillicons.dev/icons?i=postgres,sqlite,prisma,firebase" height="36" alt="PostgreSQL, SQLite, Prisma, Firebase" /> |
 | Desktop and games | <img src="https://skillicons.dev/icons?i=electron,qt,godot" height="36" alt="Electron, Qt, Godot" /> |
+| Security and networking | <img src="https://skillicons.dev/icons?i=linux,bash" height="36" alt="Linux, Bash" /> Nmap, PCAP analysis |
+| Testing and CI | xUnit, Vitest, pytest, GitHub Actions |
 | Tools | <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vscode" height="36" alt="Git, GitHub, GitHub Actions, Docker, VS Code" /> |
+
+## Education
+
+**Manisa Celal Bayar University**, B.Sc. in Software Engineering (2024 – present)
+
+## Achievements
+
+- **1st place**, industrial engineering competition organized by Arkhon (2026), followed by company training in MRP and supply chain planning
+
+## Currently learning
+
+Machine learning, cybersecurity and computer networks
